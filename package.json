@@ -122,6 +122,7 @@
     "@swc/core-linux-x64-gnu": "^1.15.13"
   },
   "overrides": {
+    "ws": "^8.23.0",
     "storybook": "$storybook"
   }
 }
