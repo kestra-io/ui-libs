@@ -1,17 +1,17 @@
 name: Security scan
 
 # Secrets (TruffleHog), static analysis (OpenGrep) and dependencies (Trivy) through kestra-io/actions' reusable
-# workflow. Findings of the master branch go to Elastic, where the security controller tower tracks them; the tower's
+# workflow. Findings of the main branch go to Elastic, where the security controller tower tracks them; the tower's
 # nightly sweep starts this workflow through workflow_dispatch (the metadata input is required for that).
 
 on:
   push:
     branches:
-      - master
+      - main
 
   pull_request:
     branches:
-      - master
+      - main
 
   workflow_dispatch:
     inputs:
